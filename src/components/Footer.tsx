@@ -19,8 +19,8 @@ const Footer = () => {
               </p>
             </div>
 
-            {/* Middle Column - Company & Socials */}
-            <div className='flex gap-[86px]'>
+            {/* Middle Column - Company, Socials & Address */}
+            <div className='flex gap-[40px] md:gap-[86px] flex-wrap'>
               {/* Company Links */}
               <div className='w-[125px]'>
                 <h4 className='text-[16px] font-medium text-black mb-4 leading-[24px]'>
@@ -67,6 +67,20 @@ const Footer = () => {
                     </li>
                   ))}
                 </ul>
+              </div>
+
+              {/* Office Address */}
+              <div>
+                <h4 className='text-[15.4px] font-medium text-black mb-4 leading-[24px]'>
+                  Office
+                </h4>
+                <p className='text-[16px] font-normal text-[#50576B] leading-[24px] max-w-[200px]'>
+                  501, Plot No: A-104, Swarna Palace
+                  <br />
+                  Mahadevapura, Gajularamaram
+                  <br />
+                  Hyderabad, Telangana 500014
+                </p>
               </div>
             </div>
 
